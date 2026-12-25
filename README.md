@@ -68,6 +68,8 @@ Pour commencer : le §1 (objet et portée), le §3 (lexique), puis les schémas 
 
 La v1.0.2 est publiée sur Zenodo depuis le 24 décembre 2026, et sa traduction anglaise depuis le 25 décembre. Ce dépôt contient la spécification, pas d'exécuteur ni de compilateur. La spécification n'a pas été relue par des pairs et aucun gain n'a été mesuré à ce jour.
 
+Le projet ne cherche pas encore de contributeurs : les *pull requests* ne sont pas examinées pour l'instant.
+
 Une ambiguïté, une erreur, un exemple qui ne se lit pas ? Ouvrez une *issue* en citant le paragraphe.
 
 ## Licence et citation
@@ -103,6 +105,8 @@ It is built on intuitionistic logic. A statement is held only if it is construct
 In the example above, `{Dunn}` weighs an argument for and an argument against. The Book must provide for all four outcomes: not established (`NonEtabli`), refuted (`Refute`), uncertain because both sides hold (`Incertain`), and held (`Tenu`). Keywords stay in French in every Book.
 
 Read the [English translation](spec/v1.0.2/LIA-Code-Specification-v1_0_2-EN.md) ([PDF](spec/v1.0.2/LIA-Code-Specification-v1_0_2-EN.pdf)), or give the [condensed English version](spec/v1.0.2/LIA-Code-Specification-v1_0_2-CONDENSED-EN.md) to an AI that reads or writes LIA-Code. The French text is authoritative. This repository holds the specification only, with no runtime or compiler. It has not been peer reviewed, and no gain has been measured so far.
+
+The project is not looking for contributors yet: pull requests are not being reviewed for now.
 
 © 2025-2026 Luc Chevry. Published under [CC BY-NC 4.0](LICENSE): free for non-commercial research and teaching, with attribution. Commercial use by agreement with Luc Chevry. LIA-Code is a trademark of LIA, Information Services.
 
