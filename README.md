@@ -50,6 +50,7 @@ Cet exemple vient de la spécification, §10bis.13.
 | [Spécification v1.0.2, français](spec/v1.0.2/LIA-Code-Specification-v1_0_2.md) ([PDF](spec/v1.0.2/LIA-Code-Specification-v1_0_2.pdf)) | Le texte de référence, le seul qui fait foi |
 | [Spécification v1.0.2, anglais](spec/v1.0.2/LIA-Code-Specification-v1_0_2-EN.md) ([PDF](spec/v1.0.2/LIA-Code-Specification-v1_0_2-EN.pdf)) | Traduction |
 | [Version condensée, français](spec/v1.0.2/LIA-Code-Specification-v1_0_2-CONDENSEE.md) | À donner à une IA qui lit ou écrit du LIA-Code |
+| [Version condensée, anglais](spec/v1.0.2/LIA-Code-Specification-v1_0_2-CONDENSED-EN.md) | Traduction de la condensée, pour le même usage |
 
 Pour commencer : le §1 (objet et portée), le §3 (lexique), puis les schémas de l'Annexe E. La grammaire EBNF est au §4.
 
@@ -81,7 +82,7 @@ It is built on intuitionistic logic. A statement is held only if it is construct
 
 In the example above, `{Dunn}` weighs an argument for and an argument against. The Book must provide for all four outcomes: not established (`NonEtabli`), refuted (`Refute`), uncertain because both sides hold (`Incertain`), and held (`Tenu`). Keywords stay in French in every Book.
 
-Read the [English translation](spec/v1.0.2/LIA-Code-Specification-v1_0_2-EN.md) ([PDF](spec/v1.0.2/LIA-Code-Specification-v1_0_2-EN.pdf)). The French text is authoritative. This repository holds the specification only, with no runtime or compiler. It has not been peer reviewed, and no gain has been measured so far.
+Read the [English translation](spec/v1.0.2/LIA-Code-Specification-v1_0_2-EN.md) ([PDF](spec/v1.0.2/LIA-Code-Specification-v1_0_2-EN.pdf)), or give the [condensed English version](spec/v1.0.2/LIA-Code-Specification-v1_0_2-CONDENSED-EN.md) to an AI that reads or writes LIA-Code. The French text is authoritative. This repository holds the specification only, with no runtime or compiler. It has not been peer reviewed, and no gain has been measured so far.
 
 © 2025-2026 Luc Chevry. Published under [CC BY-NC 4.0](LICENSE): free for non-commercial research and teaching, with attribution. Commercial use by agreement with Luc Chevry. LIA-Code is a trademark of LIA, Information Services.
 
