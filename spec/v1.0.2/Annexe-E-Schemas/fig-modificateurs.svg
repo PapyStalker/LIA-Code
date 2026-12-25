@@ -1,0 +1,583 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="fig-modificateurs" viewBox="0 0 720 955" width="720" height="955" role="img" aria-labelledby="fig-modificateurs-t fig-modificateurs-d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="fig-modificateurs-t">Les modificateurs</title><desc id="fig-modificateurs-d">Les destinations @ ; Les reprises &lt;&lt; ; Un opérateur ; Un verbe composé ; Un modificateur</desc>
+<style>
+@font-face{font-family:"Figtree";font-weight:500;src:url(data:font/woff2;base64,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) format("woff2")}
+@font-face{font-family:"Figtree";font-weight:800;src:url(data:font/woff2;base64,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) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-weight:600;src:url(data:font/woff2;base64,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) format("woff2")}
+#fig-modificateurs .rr path{fill:none;stroke:#7444c8;stroke-width:4}
+#fig-modificateurs .rr text{font:600 14px "IBM Plex Mono",Consolas,monospace;text-anchor:middle;white-space:pre;fill:#111318}
+#fig-modificateurs .rr rect{stroke-width:2.5}
+#fig-modificateurs .rr .terminal rect{fill:#111318;stroke:#111318}
+#fig-modificateurs .rr .terminal text{fill:#fff}
+#fig-modificateurs .rr .non-terminal rect{fill:#fff;stroke:#7444c8}
+#fig-modificateurs .rg{font:800 15px Figtree,"Segoe UI",Arial,sans-serif;fill:#111318}
+#fig-modificateurs .tt{font:800 21px Figtree,"Segoe UI",Arial,sans-serif;fill:#111318}
+#fig-modificateurs .nn{font:800 17px Figtree,"Segoe UI",Arial,sans-serif;text-anchor:middle}
+</style>
+<rect width="720" height="955" fill="#fff"/>
+<circle cx="26" cy="28" r="17" fill="#7444c8"/><text class="nn" x="26" y="34" fill="#fff">5</text><text class="tt" x="54" y="35">Les modificateurs</text><text class="rg" x="12" y="70">Les destinations @</text><g class="rr" transform="translate(-8 68)">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<g class="choice">
+<path d="M40 31h20" />
+<g class="sequence">
+<path d="M178.8 31h409.60" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="60" y="20" />
+<text x="74.2" y="35">@</text>
+</g>
+<path d="M88.4 31h10" />
+<path d="M98.4 31h10" />
+<g class="non-terminal">
+<rect height="22" width="70.4" x="108.4" y="20" />
+<text x="143.60" y="35">entier</text>
+
+</g>
+</g>
+<path d="M588.40 31h20" />
+<path d="M40 31a10 10 0 0 1 10 10v29a10 10 0 0 0 10 10" />
+<g class="sequence">
+<path d="M496.40 80h92.00" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="36.8" x="60" y="69" />
+<text x="78.4" y="84">@I</text>
+</g>
+<path d="M96.8 80h10" />
+<g class="choice">
+<path d="M106.8 80a10 10 0 0 0 10 -10v-9a10 10 0 0 1 10 -10" />
+<g class="skip">
+<path d="M126.8 51h349.6" />
+</g>
+<path d="M476.40 51a10 10 0 0 1 10 10v9a10 10 0 0 0 10 10" />
+<path d="M106.8 80h20" />
+<g class="sequence">
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="126.8" y="69" />
+<text x="141" y="84">{</text>
+</g>
+<path d="M155.2 80h10" />
+<path d="M165.2 80h10" />
+<g class="one-or-more">
+<path d="M175.2 80h10" />
+<g class="non-terminal">
+<rect height="22" width="87.2" x="185.2" y="69" />
+<text x="228.79" y="84">contexte</text>
+
+</g>
+<path d="M272.4 80h10" />
+<path d="M185.2 80a10 10 0 0 0 -10 10v11a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M213.6 111h58.80" />
+<rect height="22" rx="10" ry="10" width="28.4" x="185.2" y="100" />
+<text x="199.39" y="115">:</text>
+</g>
+<path d="M272.4 111a10 10 0 0 0 10 -10v-11a10 10 0 0 0 -10 -10" />
+</g>
+<path d="M282.4 80h10" />
+<path d="M292.4 80h10" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="302.4" y="69" />
+<text x="316.59" y="84">}</text>
+</g>
+<path d="M330.79 80h10" />
+<g class="choice">
+<path d="M340.79 80a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+<g class="skip">
+<path d="M360.79 60h95.60" />
+</g>
+<path d="M456.4 60a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<path d="M340.79 80h20" />
+<g class="non-terminal">
+<path d="M456.4 80h1.42e-14" />
+<rect height="22" width="95.60" x="360.79" y="69" />
+<text x="408.59" y="84">opérateur</text>
+
+</g>
+<path d="M456.4 80h20" />
+</g>
+</g>
+<path d="M476.40 80h20" />
+</g>
+</g>
+<path d="M588.40 80a10 10 0 0 0 10 -10v-29a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v100a10 10 0 0 0 10 10" />
+<g class="sequence">
+<path d="M384.40 151h204.00" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="45.2" x="60" y="140" />
+<text x="82.6" y="155">@C(</text>
+</g>
+<path d="M105.2 151h10" />
+<path d="M115.2 151h10" />
+<g class="one-or-more">
+<path d="M125.2 151h10" />
+<g class="non-terminal">
+<rect height="22" width="45.2" x="135.2" y="140" />
+<text x="157.79" y="155">nom</text>
+
+</g>
+<path d="M180.4 151h10" />
+<path d="M135.2 151a10 10 0 0 0 -10 10v11a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M163.6 182h16.80" />
+<rect height="22" rx="10" ry="10" width="28.4" x="135.2" y="171" />
+<text x="149.39" y="186">:</text>
+</g>
+<path d="M180.4 182a10 10 0 0 0 10 -10v-11a10 10 0 0 0 -10 -10" />
+</g>
+<path d="M190.4 151h10" />
+<path d="M200.4 151h10" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="210.4" y="140" />
+<text x="224.6" y="155">)</text>
+</g>
+<path d="M238.8 151h10" />
+<g class="choice">
+<path d="M248.8 151a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+<g class="skip">
+<path d="M268.8 131h95.60" />
+</g>
+<path d="M364.40 131a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<path d="M248.8 151h20" />
+<g class="non-terminal">
+<path d="M364.40 151h1.42e-14" />
+<rect height="22" width="95.60" x="268.8" y="140" />
+<text x="316.6" y="155">opérateur</text>
+
+</g>
+<path d="M364.40 151h20" />
+</g>
+</g>
+<path d="M588.40 151a10 10 0 0 0 10 -10v-100a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v171a10 10 0 0 0 10 10" />
+<g class="sequence">
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="36.8" x="60" y="211" />
+<text x="78.4" y="226">@(</text>
+</g>
+<path d="M96.8 222h10" />
+<g class="choice">
+<path d="M106.8 222h20" />
+<g class="sequence">
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="126.8" y="211" />
+<text x="141" y="226">-</text>
+</g>
+<path d="M155.2 222h10" />
+<path d="M165.2 222h10" />
+<g class="non-terminal">
+<rect height="22" width="70.4" x="175.2" y="211" />
+<text x="210.39" y="226">entier</text>
+
+</g>
+<path d="M245.6 222h10" />
+<path d="M255.6 222h10" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="265.6" y="211" />
+<text x="279.8" y="226">+</text>
+</g>
+<path d="M294 222h10" />
+<path d="M304 222h10" />
+<g class="non-terminal">
+<rect height="22" width="70.4" x="314" y="211" />
+<text x="349.2" y="226">entier</text>
+
+</g>
+</g>
+<path d="M384.40 222h20" />
+<path d="M106.8 222a10 10 0 0 1 10 10v11a10 10 0 0 0 10 10" />
+<g class="sequence">
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="126.8" y="242" />
+<text x="141" y="257">+</text>
+</g>
+<path d="M155.2 253h10" />
+<path d="M165.2 253h10" />
+<g class="non-terminal">
+<rect height="22" width="70.4" x="175.2" y="242" />
+<text x="210.39" y="257">entier</text>
+
+</g>
+<path d="M245.6 253h10" />
+<path d="M255.6 253h10" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="265.6" y="242" />
+<text x="279.8" y="257">-</text>
+</g>
+<path d="M294 253h10" />
+<path d="M304 253h10" />
+<g class="non-terminal">
+<rect height="22" width="70.4" x="314" y="242" />
+<text x="349.2" y="257">entier</text>
+
+</g>
+</g>
+<path d="M384.40 253a10 10 0 0 0 10 -10v-11a10 10 0 0 1 10 -10" />
+</g>
+<path d="M404.40 222h10" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="414.40" y="211" />
+<text x="428.6" y="226">)</text>
+</g>
+<path d="M442.8 222h10" />
+<g class="choice">
+<path d="M452.8 222a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+<g class="skip">
+<path d="M472.8 202h95.60" />
+</g>
+<path d="M568.40 202a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<path d="M452.8 222h20" />
+<g class="non-terminal">
+<path d="M568.4 222h1.42e-14" />
+<rect height="22" width="95.60" x="472.8" y="211" />
+<text x="520.6" y="226">opérateur</text>
+
+</g>
+<path d="M568.40 222h20" />
+</g>
+</g>
+<path d="M588.40 222a10 10 0 0 0 10 -10v-171a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v233a10 10 0 0 0 10 10" />
+<g class="sequence">
+<path d="M217.2 284h371.20" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="36.8" x="60" y="273" />
+<text x="78.4" y="288">@!</text>
+</g>
+<path d="M96.8 284h10" />
+<g class="choice">
+<path d="M106.8 284h20" />
+<g class="non-terminal">
+<rect height="22" width="70.4" x="126.8" y="273" />
+<text x="162" y="288">entier</text>
+
+</g>
+<path d="M197.2 284h20" />
+<path d="M106.8 284a10 10 0 0 1 10 10v11a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M155.2 315h42.00" />
+<rect height="22" rx="10" ry="10" width="28.4" x="126.8" y="304" />
+<text x="141" y="319">_</text>
+</g>
+<path d="M197.2 315a10 10 0 0 0 10 -10v-11a10 10 0 0 1 10 -10" />
+</g>
+</g>
+<path d="M588.40 284a10 10 0 0 0 10 -10v-233a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v295a10 10 0 0 0 10 10" />
+<g class="sequence">
+<path d="M300.8 346h287.60" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="60" y="335" />
+<text x="74.2" y="350">@</text>
+</g>
+<path d="M88.4 346h10" />
+<path d="M98.4 346h10" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="108.4" y="335" />
+<text x="122.60" y="350">[</text>
+</g>
+<path d="M136.8 346h10" />
+<path d="M146.8 346h10" />
+<g class="non-terminal">
+<rect height="22" width="95.60" x="156.8" y="335" />
+<text x="204.60" y="350">opérateur</text>
+
+</g>
+<path d="M252.40 346h10" />
+<path d="M262.40 346h10" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="272.40" y="335" />
+<text x="286.6" y="350">]</text>
+</g>
+</g>
+<path d="M588.40 346a10 10 0 0 0 10 -10v-295a10 10 0 0 1 10 -10" />
+</g>
+<path class="end" d="M 608.40 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</g><text class="rg" x="12" y="473">Les reprises &lt;&lt;</text><g class="rr" transform="translate(-8 471)">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 30v20m10 -20v20m-10 -10h20" />
+</g>
+<g class="choice">
+<path d="M40 40h20" />
+<g class="sequence">
+<path d="M386 40h25.19" />
+<g class="choice">
+<path d="M60 40h20" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="70.4" x="80" y="29" />
+<text x="115.2" y="44">&lt;&lt; D&lt;0</text>
+</g>
+<path d="M150.4 40h20" />
+<path d="M60 40a10 10 0 0 1 10 10v11a10 10 0 0 0 10 10" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="70.4" x="80" y="60" />
+<text x="115.2" y="75">&lt;&lt; D&gt;0</text>
+</g>
+<path d="M150.4 71a10 10 0 0 0 10 -10v-11a10 10 0 0 1 10 -10" />
+<path d="M60 40a10 10 0 0 1 10 10v42a10 10 0 0 0 10 10" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="70.4" x="80" y="91" />
+<text x="115.2" y="106">&lt;&lt; D=0</text>
+</g>
+<path d="M150.4 102a10 10 0 0 0 10 -10v-42a10 10 0 0 1 10 -10" />
+</g>
+<g class="choice">
+<path d="M170.4 40a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+<g class="skip">
+<path d="M190.4 20h175.6" />
+</g>
+<path d="M366 20a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<path d="M170.4 40h20" />
+<g class="sequence">
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="190.4" y="29" />
+<text x="204.6" y="44">,</text>
+</g>
+<path d="M218.8 40h10" />
+<path d="M228.8 40h10" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="36.8" x="238.8" y="29" />
+<text x="257.2" y="44">R=</text>
+</g>
+<path d="M275.6 40h10" />
+<path d="M285.6 40h10" />
+<g class="non-terminal">
+<rect height="22" width="70.4" x="295.6" y="29" />
+<text x="330.8" y="44">entier</text>
+
+</g>
+</g>
+<path d="M366 40h20" />
+</g>
+</g>
+<path d="M411.19 40h20" />
+<path d="M40 40a10 10 0 0 1 10 10v73a10 10 0 0 0 10 10" />
+<g class="sequence">
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="36.8" x="60" y="122" />
+<text x="78.4" y="137">&lt;&lt;</text>
+</g>
+<path d="M96.8 133h10" />
+<g class="choice">
+<path d="M106.8 133h20" />
+<g class="terminal">
+<path d="M180.4 133h-7.10e-15" />
+<rect height="22" rx="10" ry="10" width="53.6" x="126.8" y="122" />
+<text x="153.6" y="137">Digg</text>
+</g>
+<path d="M180.39 133h20" />
+<path d="M106.8 133a10 10 0 0 1 10 10v11a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M172 164h8.39" />
+<rect height="22" rx="10" ry="10" width="45.2" x="126.8" y="153" />
+<text x="149.4" y="168">Fly</text>
+</g>
+<path d="M180.39 164a10 10 0 0 0 10 -10v-11a10 10 0 0 1 10 -10" />
+</g>
+<path d="M200.39 133h10" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="210.39" y="122" />
+<text x="224.59" y="137">[</text>
+</g>
+<path d="M238.79 133h10" />
+<path d="M248.79 133h10" />
+<g class="non-terminal">
+<rect height="22" width="104" x="258.79" y="122" />
+<text x="310.79" y="137">contrainte</text>
+
+</g>
+<path d="M362.79 133h10" />
+<path d="M372.79 133h10" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="382.79" y="122" />
+<text x="396.99" y="137">]</text>
+</g>
+</g>
+<path d="M411.19 133a10 10 0 0 0 10 -10v-73a10 10 0 0 1 10 -10" />
+<path d="M40 40a10 10 0 0 1 10 10v135a10 10 0 0 0 10 10" />
+<g class="sequence">
+<path d="M317.59 195h93.59" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="36.8" x="60" y="184" />
+<text x="78.4" y="199">&lt;&lt;</text>
+</g>
+<path d="M96.8 195h10" />
+<path d="M106.8 195h10" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="116.8" y="184" />
+<text x="131" y="199">[</text>
+</g>
+<path d="M145.2 195h10" />
+<path d="M155.2 195h10" />
+<g class="non-terminal">
+<rect height="22" width="104" x="165.2" y="184" />
+<text x="217.2" y="199">contrainte</text>
+
+</g>
+<path d="M269.2 195h10" />
+<path d="M279.2 195h10" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="289.2" y="184" />
+<text x="303.4" y="199">]</text>
+</g>
+</g>
+<path d="M411.19 195a10 10 0 0 0 10 -10v-135a10 10 0 0 1 10 -10" />
+</g>
+<path class="end" d="M 431.19 40 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</g><text class="rg" x="509.19999999999993" y="473">Un opérateur</text><g class="rr" transform="translate(489.2 471)">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<g class="choice">
+<path d="M40 31h20" />
+<g class="terminal">
+<path d="M88.4 31h7.10e-15" />
+<rect height="22" rx="10" ry="10" width="28.4" x="60" y="20" />
+<text x="74.2" y="35">+</text>
+</g>
+<path d="M88.4 31h20" />
+<path d="M40 31a10 10 0 0 1 10 10v11a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M88.4 62h7.10e-15" />
+<rect height="22" rx="10" ry="10" width="28.4" x="60" y="51" />
+<text x="74.2" y="66">-</text>
+</g>
+<path d="M88.4 62a10 10 0 0 0 10 -10v-11a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v42a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M88.4 93h7.10e-15" />
+<rect height="22" rx="10" ry="10" width="28.4" x="60" y="82" />
+<text x="74.2" y="97">*</text>
+</g>
+<path d="M88.4 93a10 10 0 0 0 10 -10v-42a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v73a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M88.4 124h7.10e-15" />
+<rect height="22" rx="10" ry="10" width="28.4" x="60" y="113" />
+<text x="74.2" y="128">/</text>
+</g>
+<path d="M88.4 124a10 10 0 0 0 10 -10v-73a10 10 0 0 1 10 -10" />
+</g>
+<path class="end" d="M 108.4 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</g><text class="rg" x="12" y="725">Un verbe composé</text><g class="rr" transform="translate(-8 723)">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 30v20m10 -20v20m-10 -10h20" />
+</g>
+<path d="M40 40h10" />
+<g class="sequence">
+<g class="choice">
+<path d="M50 40h20" />
+<g class="terminal">
+<path d="M123.6 40h25.20" />
+<rect height="22" rx="10" ry="10" width="53.6" x="70" y="29" />
+<text x="96.8" y="44">Digg</text>
+</g>
+<path d="M148.8 40h20" />
+<path d="M50 40a10 10 0 0 1 10 10v11a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M115.2 71h33.60" />
+<rect height="22" rx="10" ry="10" width="45.2" x="70" y="60" />
+<text x="92.6" y="75">Fly</text>
+</g>
+<path d="M148.8 71a10 10 0 0 0 10 -10v-11a10 10 0 0 1 10 -10" />
+<path d="M50 40a10 10 0 0 1 10 10v42a10 10 0 0 0 10 10" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="78.80" x="70" y="91" />
+<text x="109.4" y="106">Reframe</text>
+</g>
+<path d="M148.8 102a10 10 0 0 0 10 -10v-42a10 10 0 0 1 10 -10" />
+<path d="M50 40a10 10 0 0 1 10 10v73a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M140.4 133h8.40" />
+<rect height="22" rx="10" ry="10" width="70.4" x="70" y="122" />
+<text x="105.2" y="137">Rotate</text>
+</g>
+<path d="M148.8 133a10 10 0 0 0 10 -10v-73a10 10 0 0 1 10 -10" />
+<path d="M50 40a10 10 0 0 1 10 10v104a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M123.6 164h25.20" />
+<rect height="22" rx="10" ry="10" width="53.6" x="70" y="153" />
+<text x="96.8" y="168">Turn</text>
+</g>
+<path d="M148.8 164a10 10 0 0 0 10 -10v-104a10 10 0 0 1 10 -10" />
+<path d="M50 40a10 10 0 0 1 10 10v135a10 10 0 0 0 10 10" />
+<g class="terminal">
+<path d="M123.6 195h25.20" />
+<rect height="22" rx="10" ry="10" width="53.6" x="70" y="184" />
+<text x="96.8" y="199">Fork</text>
+</g>
+<path d="M148.8 195a10 10 0 0 0 10 -10v-135a10 10 0 0 1 10 -10" />
+</g>
+<g class="choice">
+<path d="M168.8 40a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10" />
+<g class="skip">
+<path d="M188.8 20h192.4" />
+</g>
+<path d="M381.20 20a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10" />
+<path d="M168.8 40h20" />
+<g class="sequence">
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="188.8" y="29" />
+<text x="203" y="44">[</text>
+</g>
+<path d="M217.20 40h10" />
+<path d="M227.20 40h10" />
+<g class="non-terminal">
+<rect height="22" width="95.60" x="237.20" y="29" />
+<text x="285" y="44">opérateur</text>
+
+</g>
+<path d="M332.8 40h10" />
+<path d="M342.8 40h10" />
+<g class="terminal">
+<rect height="22" rx="10" ry="10" width="28.4" x="352.8" y="29" />
+<text x="367" y="44">]</text>
+</g>
+</g>
+<path d="M381.20 40h20" />
+</g>
+</g>
+<path d="M401.20 40h10" />
+<path class="end" d="M 411.20 40 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</g><text class="rg" x="489.20000000000005" y="725">Un modificateur</text><g class="rr" transform="translate(469.2 723)">
+<g transform="translate(.5 .5)">
+<g class="start">
+<path d="M20 21v20m10 -20v20m-10 -10h20" />
+</g>
+<g class="choice">
+<path d="M40 31h20" />
+<g class="non-terminal">
+<rect height="22" width="129.2" x="60" y="20" />
+<text x="124.6" y="35">destination @</text>
+
+</g>
+<path d="M189.2 31h20" />
+<path d="M40 31a10 10 0 0 1 10 10v11a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<path d="M164 62h25.19" />
+<rect height="22" width="104" x="60" y="51" />
+<text x="112" y="66">reprise &lt;&lt;</text>
+
+</g>
+<path d="M189.2 62a10 10 0 0 0 10 -10v-11a10 10 0 0 1 10 -10" />
+<path d="M40 31a10 10 0 0 1 10 10v42a10 10 0 0 0 10 10" />
+<g class="non-terminal">
+<rect height="22" width="129.2" x="60" y="82" />
+<text x="124.6" y="97">verbe composé</text>
+
+</g>
+<path d="M189.2 93a10 10 0 0 0 10 -10v-42a10 10 0 0 1 10 -10" />
+</g>
+<path class="end" d="M 209.2 31 h 20 m -10 -10 v 20 m 10 -20 v 20" />
+</g>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4ZjZhYjE5NC1hNDY5LTQ0YzMtOGIyYi02M2JhMjMwMWNhNTAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOc5bySUaqaQklpXCCH3Ic8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2ZjdmMWY2NS0yYzhiLTQ3MzctYWUyZS00ZmE0ZjM3YzdlZjZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoRBqGp0waw/o2I4XxU8sQAgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggS+2SVMNr9JbHCnBPFI7Odcat7ptWiE453RRDvF4RIwmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCpfkMEOHfL3dFmSSqQqvPEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYII2X5+lRvl+4ZEXIDdEEOvW/lMb2Tfmbx6UaLsZd8PaCZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GYiKZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjhmNmFiMTk0LWE0NjktNDRjMy04YjJiLTYzYmEyMzAxY2E1MC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjY0ZTk5ZGVjLTc5N2UtNDQ1ZC04YmNkLWYzMjdhZTczMDlkOXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBL7ZJUw2v0lscKcE8Ujs51xq3um1aITjndFEO8XhEjCaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgga3kEzSTU091mwNA2XpjPBGrlXaHzLv9UbtK7ZWBBzviiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg3siSiTU+mSieTByk6xdUmX71zBU4RI60F5mfKlfDBbp0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPLXlZWpIgXhnI7JBVEcUuM0wdjdNwaqkFm85Alu+IZagFP8+IETJUv2G8pNzJ3/sdxnOPp/yv+5JenNVXimyes=</c2pa:manifest></metadata></svg>

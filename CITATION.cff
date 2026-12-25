@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Pour citer LIA-Code / To cite LIA-Code:"
+title: "LIA-Code v1.0.2"
+authors:
+  - family-names: Chevry
+    given-names: Luc
+version: "1.0.2"
+date-released: "2026-12-24"
+doi: 10.5281/zenodo.25608804
+license: CC-BY-NC-4.0
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25608804
+    description: "Texte de référence, français / Authoritative text, French"
+  - type: doi
+    value: 10.5281/zenodo.25632865
+    description: "Traduction anglaise / English translation"

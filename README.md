@@ -1,2 +1,88 @@
 # LIA-Code
-Non-Commutative Reasoning Algebra for LLM, HLM , SLM et Agentic
+
+**Une algèbre de raisonnement non commutative, lisible par un humain et compilable par une IA.**
+
+*English version below.*
+
+Français : [![DOI français](https://zenodo.org/badge/DOI/10.5281/zenodo.25608804.svg)](https://doi.org/10.5281/zenodo.25608804)
+English: [![DOI English](https://zenodo.org/badge/DOI/10.5281/zenodo.25632865.svg)](https://doi.org/10.5281/zenodo.25632865)
+
+LIA-Code sert à composer des raisonnements, connus (bibliothèque) ou actuels, autour d'hypothèses exprimées en langage courant. Un raisonnement s'écrit dans un Livre : ses étapes, ses points de contrôle et ce qu'il fait de chaque issue y sont visibles. Le langage est ré-entrant et fractal.
+
+Il est construit sur la logique intuitionniste. Un énoncé n'est tenu que s'il est construit. Ce qui n'est pas construit reste non établi, jamais faux. Une réfutation est elle aussi une construction.
+
+## Un exemple
+
+`{Dunn}` pèse un argument pour et un argument contre. Le Livre doit prévoir les quatre issues : non établi, réfuté, incertain (les deux tiennent ensemble), tenu.
+
+```
+Code(Ex_Dunn_Texte) {
+    version: "0.2.0",
+    lia: "1.0.2",
+    intention: Technique
+}
+
+[Workers]
+    W0 : Routeur
+    A : Attention
+
+[Constructs]
+[Dunn.Achat]
+[Achat.NonEtabli]
+    A
+[Achat.Refute]
+    A
+[Achat.Incertain]
+    A
+[Achat.Tenu]
+    A
+
+[Pipeline]
+    W0 >> {Achat}( "argument pour", "argument contre" )
+```
+
+Cet exemple vient de la spécification, §10bis.13.
+
+## Lire la spécification
+
+| Document | Pour qui |
+|---|---|
+| [Spécification v1.0.2, français](spec/v1.0.2/LIA-Code-Specification-v1_0_2.md) ([PDF](spec/v1.0.2/LIA-Code-Specification-v1_0_2.pdf)) | Le texte de référence, le seul qui fait foi |
+| [Spécification v1.0.2, anglais](spec/v1.0.2/LIA-Code-Specification-v1_0_2-EN.md) ([PDF](spec/v1.0.2/LIA-Code-Specification-v1_0_2-EN.pdf)) | Traduction |
+| [Version condensée, français](spec/v1.0.2/LIA-Code-Specification-v1_0_2-CONDENSEE.md) | À donner à une IA qui lit ou écrit du LIA-Code |
+
+Pour commencer : le §1 (objet et portée), le §3 (lexique), puis les schémas de l'Annexe E. La grammaire EBNF est au §4.
+
+## État
+
+La v1.0.2 est publiée sur Zenodo depuis le 24 décembre 2026, et sa traduction anglaise depuis le 25 décembre. Ce dépôt contient la spécification, pas d'exécuteur ni de compilateur. La spécification n'a pas été relue par des pairs et aucun gain n'a été mesuré à ce jour.
+
+Une ambiguïté, une erreur, un exemple qui ne se lit pas ? Ouvrez une *issue* en citant le paragraphe.
+
+## Licence et citation
+
+© 2025-2026 Luc Chevry. Spécification publiée sous licence [CC BY-NC 4.0](LICENSE) : recherche et enseignement non lucratifs libres, avec citation de l'auteur. Usage commercial : sur accord de Luc Chevry.
+
+LIA-Code est une marque de LIA, Information Services.
+
+Antériorité : dépôt e-Soleau INPI DSO2026052945 du 24 décembre 2026.
+
+Pour citer le texte de référence : Chevry, L. (2026). *LIA-Code v1.0.2 Release : Algèbre de Raisonnement Non-Commutative pour Orchestration LLM, HRM, SLM et Agents Autonomes*. Zenodo. https://doi.org/10.5281/zenodo.25608804
+
+---
+
+## English
+
+**A non-commutative algebra of reasoning that a human can read and an AI can compile.**
+
+LIA-Code composes reasoning, known (from a library) or current, around hypotheses stated in plain language. A piece of reasoning is written as a Book: its steps, its checks and what it does with each outcome are all visible. The language is re-entrant and fractal.
+
+It is built on intuitionistic logic. A statement is held only if it is constructed. What is not constructed is not established, never false. A refutation is itself a construction.
+
+In the example above, `{Dunn}` weighs an argument for and an argument against. The Book must provide for all four outcomes: not established (`NonEtabli`), refuted (`Refute`), uncertain because both sides hold (`Incertain`), and held (`Tenu`). Keywords stay in French in every Book.
+
+Read the [English translation](spec/v1.0.2/LIA-Code-Specification-v1_0_2-EN.md) ([PDF](spec/v1.0.2/LIA-Code-Specification-v1_0_2-EN.pdf)). The French text is authoritative. This repository holds the specification only, with no runtime or compiler. It has not been peer reviewed, and no gain has been measured so far.
+
+© 2025-2026 Luc Chevry. Published under [CC BY-NC 4.0](LICENSE): free for non-commercial research and teaching, with attribution. Commercial use by agreement with Luc Chevry. LIA-Code is a trademark of LIA, Information Services.
+
+To cite the English translation: Chevry, L. (2026). *LIA-Code v1.0.2 Release: Non Commutative Reasoning Algebra for LLM, HRM, SLM and Agentic Orchestration*. Zenodo. https://doi.org/10.5281/zenodo.25632865
