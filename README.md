@@ -5,12 +5,14 @@
 *English version below.*
 
 <p>
-<a href="spec/v1.0.2/Annexe-E-Schemas/fig-plan.svg"><img height="180" src="spec/v1.0.2/Annexe-E-Schemas/fig-plan.svg" alt="Plan d'un Livre : manifeste, déclarations, Constructs, pipeline, paragraphes" title="Le plan d'un Livre : cliquer pour agrandir"></a>&nbsp;&nbsp;
-<a href="spec/v1.0.2/Annexe-E-Schemas/fig-dunn.svg"><img height="180" src="spec/v1.0.2/Annexe-E-Schemas/fig-dunn.svg" alt="Vie d'un appel de {Dunn}" title="Vie d'un appel de {Dunn} : cliquer pour agrandir"></a>&nbsp;&nbsp;
-<a href="spec/v1.0.2/Annexe-E-Schemas/fig-within.svg"><img height="180" src="spec/v1.0.2/Annexe-E-Schemas/fig-within.svg" alt="Vie d'un appel de {Within}" title="Vie d'un appel de {Within} : cliquer pour agrandir"></a>
+<a href="spec/v1.0.2/Annexe-E-Schemas/fig-plan.svg"><img height="160" src="spec/v1.0.2/Annexe-E-Schemas/fig-plan.svg" alt="Plan d'un Livre : manifeste, déclarations, Constructs, pipeline, paragraphes" title="Le plan d'un Livre : cliquer pour agrandir"></a>&nbsp;&nbsp;
+<a href="spec/v1.0.2/Annexe-E-Schemas/fig-livre.svg"><img height="160" src="spec/v1.0.2/Annexe-E-Schemas/fig-livre.svg" alt="Le Livre et le manifeste, en schémas de syntaxe" title="Le Livre et le manifeste : cliquer pour agrandir"></a>&nbsp;&nbsp;
+<a href="spec/v1.0.2/Annexe-E-Schemas/fig-guess.svg"><img height="160" src="spec/v1.0.2/Annexe-E-Schemas/fig-guess.svg" alt="Vie d'un appel de {Guess}" title="Vie d'un appel de {Guess} : cliquer pour agrandir"></a>&nbsp;&nbsp;
+<a href="spec/v1.0.2/Annexe-E-Schemas/fig-within.svg"><img height="160" src="spec/v1.0.2/Annexe-E-Schemas/fig-within.svg" alt="Vie d'un appel de {Within}" title="Vie d'un appel de {Within} : cliquer pour agrandir"></a>&nbsp;&nbsp;
+<a href="spec/v1.0.2/Annexe-E-Schemas/fig-dunn.svg"><img height="160" src="spec/v1.0.2/Annexe-E-Schemas/fig-dunn.svg" alt="Vie d'un appel de {Dunn}" title="Vie d'un appel de {Dunn} : cliquer pour agrandir"></a>
 </p>
 
-*Le plan d'un Livre, un appel de `{Dunn}`, un appel de `{Within}` : cliquez pour agrandir.*
+*Le plan d'un Livre, sa syntaxe, puis un appel de `{Guess}`, de `{Within}` et de `{Dunn}` : cliquez pour agrandir.*
 
 Français : [![DOI français](https://zenodo.org/badge/DOI/10.5281/zenodo.25608804.svg)](https://doi.org/10.5281/zenodo.25608804)
 English: [![DOI English](https://zenodo.org/badge/DOI/10.5281/zenodo.25632865.svg)](https://doi.org/10.5281/zenodo.25632865)
@@ -85,12 +87,14 @@ Pour citer le texte de référence : Chevry, L. (2026). *LIA-Code v1.0.2 Release
 **A non-commutative algebra of reasoning that a human can read and an AI can compile.**
 
 <p>
-<a href="spec/v1.0.2/Annex-E-Diagrams/fig-plan.svg"><img height="180" src="spec/v1.0.2/Annex-E-Diagrams/fig-plan.svg" alt="Plan of a Book: manifest, declarations, Constructs, pipeline, paragraphs" title="The plan of a Book: click to enlarge"></a>&nbsp;&nbsp;
-<a href="spec/v1.0.2/Annex-E-Diagrams/fig-dunn.svg"><img height="180" src="spec/v1.0.2/Annex-E-Diagrams/fig-dunn.svg" alt="Life of a call of {Dunn}" title="Life of a call of {Dunn}: click to enlarge"></a>&nbsp;&nbsp;
-<a href="spec/v1.0.2/Annex-E-Diagrams/fig-within.svg"><img height="180" src="spec/v1.0.2/Annex-E-Diagrams/fig-within.svg" alt="Life of a call of {Within}" title="Life of a call of {Within}: click to enlarge"></a>
+<a href="spec/v1.0.2/Annex-E-Diagrams/fig-plan.svg"><img height="160" src="spec/v1.0.2/Annex-E-Diagrams/fig-plan.svg" alt="Plan of a Book: manifest, declarations, Constructs, pipeline, paragraphs" title="The plan of a Book: click to enlarge"></a>&nbsp;&nbsp;
+<a href="spec/v1.0.2/Annex-E-Diagrams/fig-livre.svg"><img height="160" src="spec/v1.0.2/Annex-E-Diagrams/fig-livre.svg" alt="The Book and the manifest, as syntax diagrams" title="The Book and the manifest: click to enlarge"></a>&nbsp;&nbsp;
+<a href="spec/v1.0.2/Annex-E-Diagrams/fig-guess.svg"><img height="160" src="spec/v1.0.2/Annex-E-Diagrams/fig-guess.svg" alt="Life of a call of {Guess}" title="Life of a call of {Guess}: click to enlarge"></a>&nbsp;&nbsp;
+<a href="spec/v1.0.2/Annex-E-Diagrams/fig-within.svg"><img height="160" src="spec/v1.0.2/Annex-E-Diagrams/fig-within.svg" alt="Life of a call of {Within}" title="Life of a call of {Within}: click to enlarge"></a>&nbsp;&nbsp;
+<a href="spec/v1.0.2/Annex-E-Diagrams/fig-dunn.svg"><img height="160" src="spec/v1.0.2/Annex-E-Diagrams/fig-dunn.svg" alt="Life of a call of {Dunn}" title="Life of a call of {Dunn}: click to enlarge"></a>
 </p>
 
-*The plan of a Book, a call of `{Dunn}`, a call of `{Within}`: click to enlarge.*
+*The plan of a Book, its syntax, then a call of `{Guess}`, `{Within}` and `{Dunn}`: click to enlarge.*
 
 LIA-Code composes reasoning, known (from a library) or current, around hypotheses stated in plain language. A piece of reasoning is written as a Book: its steps, its checks and what it does with each outcome are all visible. The language is re-entrant and fractal.
 
