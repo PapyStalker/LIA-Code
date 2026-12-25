@@ -108,6 +108,8 @@ Read the [English translation](spec/v1.0.2/LIA-Code-Specification-v1_0_2-EN.md) 
 
 The project is not looking for contributors yet: pull requests are not being reviewed for now.
 
+An ambiguity, a mistake, an example that does not read well? Open an issue and quote the section.
+
 © 2025-2026 Luc Chevry. Published under [CC BY-NC 4.0](LICENSE): free for non-commercial research and teaching, with attribution. Commercial use by agreement with Luc Chevry. LIA-Code is a trademark of LIA, Information Services.
 
 To cite the English translation: Chevry, L. (2026). *LIA-Code v1.0.2 Release: Non Commutative Reasoning Algebra for LLM, HRM, SLM and Agentic Orchestration*. Zenodo. https://doi.org/10.5281/zenodo.25632865
